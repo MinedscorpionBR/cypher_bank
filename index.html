@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta content="#0b100e" name="theme-color"/>
+    <title>
+      Cypherbank | Seu dinheiro, suas regras
+    </title>
+    <link href="assets/logo.png" rel="icon"/>
+    <link href="style.css" rel="stylesheet"/>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <noscript>Ative o JavaScript no navegador para acessar sua conta.</noscript>
+    <div class="splash" id="splash">
+      <div class="splash-logo">
+        <img alt="Cypherbank" src="assets/logo.png"/>
+      </div>
+      <div class="loader">
+        <i>
+        </i>
+      </div>
+      <p>
+        Inicializando seu firewall financeiro
+      </p>
+    </div>
+    <header class="topbar">
+      <a class="brand" data-go="inicio" href="#inicio">
+        <img alt="Logo Cypherbank" src="assets/logo.png"/>
+        <span>cypher<span>bank</span>
+          <small>
+            FIREWALL FINANCEIRO
+          </small>
+        </span>
+      </a>
+      <nav id="public-nav">
+        <a href="#inicio">
+          Início
+        </a>
+        <a href="#como">
+          Como funciona
+        </a>
+        <a href="#beneficios">
+          Benefícios
+        </a>
+        <a href="#planos">
+          Planos
+        </a>
+      </nav>
+      <div class="header-actions">
+        <span class="demo-label">Demonstração</span>
+        <button class="btn outline" id="enter">
+          Entrar
+        </button>
+        <button class="btn primary" id="create">
+          Criar conta
+        </button>
+        <button class="btn outline" hidden="" id="exit">
+          Sair
+        </button>
+      </div>
+    </header>
+    <main class="landing" id="landing">
+      <section class="hero" id="inicio">
+        <div>
+          <span class="eyebrow">
+            FINANÇAS COM CONTROLE
+          </span>
+          <h1>
+            Controle seus gastos.
+            <br/>
+            <em>
+              Antes de perder o controle.
+            </em>
+          </h1>
+          <p>
+            Um banco digital pensado para proteger seu dinheiro. Defina seu limite mensal, bloqueie gastos por impulso e ganhe estrelas por cumprir suas metas.
+          </p>
+          <div class="actions">
+            <button class="btn primary" data-open="register">
+              Começar agora
+              <span>
+                ↗
+              </span>
+            </button>
+            <a class="btn outline" href="#como">
+              Como funciona
+            </a>
+          </div>
+          <small class="muted">
+            
+          </small>
+        </div>
+        <div class="preview panel">
+          <div class="section-head">
+            <span class="eyebrow">
+              PRÉVIA DO PAINEL
+            </span>
+            <span class="pill good">
+              ● Firewall ativo
+            </span>
+          </div>
+          <p class="muted">
+            Limite mensal
+          </p>
+          <h2>
+            R$ 1.000,00
+          </h2>
+          <div class="split">
+            <span>
+              Gastos R$ 650,00
+            </span>
+            <span>
+              Restam R$ 350,00
+            </span>
+          </div>
+          <div class="progress">
+            <i style="width:65%">
+            </i>
+          </div>
+          <div class="notice">
+            ◈ O sistema bloqueia pagamentos acima do teto.
+          </div>
+          <div class="sample-card">
+            <span>
+              CY • DIGITAL
+            </span>
+            <span>
+              •••• 2048
+            </span>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="como">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">
+              COMO FUNCIONA
+            </span>
+            <h2>
+              Como o Cypherbank ajuda você
+            </h2>
+          </div>
+        </div>
+        <div class="grid three">
+          <article class="panel feature">
+            <span class="feature-icon">
+              ◈
+            </span>
+            <h3>
+              Trava de gastos
+            </h3>
+            <p>
+              Defina um teto e bloqueie categorias. Não ultrapasse seu orçamento.
+            </p>
+          </article>
+          <article class="panel feature" id="beneficios">
+            <span class="feature-icon">
+              ★
+            </span>
+            <h3>
+              Metas e recompensas
+            </h3>
+            <p>
+              Cumpra metas, ganhe estrelas e troque por produtos.
+            </p>
+          </article>
+          <article class="panel feature" id="planos">
+            <span class="feature-icon">
+              ✦
+            </span>
+            <h3>
+              Planos e bem-estar
+            </h3>
+            <p>
+              Conheça Pro, Pro Premium, Premium Família, Pro Premium Família e o adicional Plus.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="cta panel">
+        <div>
+          <h2>
+            Seu orçamento, suas regras.
+          </h2>
+          <p class="muted">
+            Experimente o banco que coloca você no controle.
+          </p>
+        </div>
+        <button class="btn primary" data-open="register">
+          Criar minha conta
+        </button>
+      </section>
+      <footer>
+        <b>
+          Cypherbank
+        </b>
+        <span>
+          Conta de demonstração
+        </span>
+        <div>
+          <button class="text-btn" data-info="about">
+            Sobre
+          </button>
+          <button class="text-btn" data-info="privacy">
+            Privacidade
+          </button>
+          <button class="text-btn" data-info="contact">
+            Contato
+          </button>
+        </div>
+      </footer>
+    </main>
+    <main class="app" hidden="" id="app">
+      <aside class="sidebar">
+        <div class="profile">
+          <span class="avatar" id="avatar">
+            F
+          </span>
+          <div>
+            <b id="profile-name">
+              Francisco
+            </b>
+            <small id="profile-plan">
+              Conta gratuita
+            </small>
+          </div>
+        </div>
+        <nav aria-label="Menu do banco" id="app-nav">
+          <button class="active" data-page="dashboard">
+            <span>
+              ⌂
+            </span>
+            Visão geral
+          </button>
+          <button data-page="pix">
+            <span>
+              ◇
+            </span>
+            Pix e pagamentos
+          </button>
+          <button data-page="cards">
+            <span>▰</span>
+            Cartões
+          </button>
+          <button data-page="firewall">
+            <span>
+              ◈
+            </span>
+            Firewall
+          </button>
+          <button data-page="invest">
+            <span>
+              ↗
+            </span>
+            Investimentos
+          </button>
+          <button data-page="store">
+            <span>
+              ▣
+            </span>
+            Loja CY
+          </button>
+          <button data-page="rewards">
+            <span>
+              ★
+            </span>
+            Estrelas
+          </button>
+          <button data-page="draw">
+            <span>🎁</span>
+            Sorteios
+          </button>
+          <button data-page="pro">
+            <span>
+              ✦
+            </span>
+            Planos
+          </button>
+          <button data-page="history">
+            <span>
+              ≡
+            </span>
+            Extrato
+          </button>
+        </nav>
+
+      </aside>
+      <div class="app-main">
+        <div id="page-content">
+        </div>
+        <footer class="app-footer">
+          Cypherbank • Conta de demonstração
+        </footer>
+      </div>
+    </main>
+    <dialog id="modal">
+      <form id="modal-form">
+        <div class="section-head">
+          <h2 id="modal-title">
+          </h2>
+          <button aria-label="Fechar" class="icon-btn" id="close-modal" type="button">
+            ×
+          </button>
+        </div>
+        <div id="modal-body">
+        </div>
+        <p class="error" id="modal-error" role="alert">
+        </p>
+        <div class="actions" id="modal-actions">
+          <button class="btn outline" id="cancel-modal" type="button">
+            Cancelar
+          </button>
+          <button class="btn primary" id="modal-submit" type="submit">
+            Confirmar
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div aria-live="polite" id="toast" role="status">
+    </div>
+  </body>
+</html>
